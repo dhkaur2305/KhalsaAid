@@ -1,0 +1,135 @@
+header {
+    padding: 10px;
+    color: #072d75;
+    text-align: center;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color: rgb(255, 252, 252);
+    border-radius: 20px;
+    font-size: 35px;
+    font-weight: 800;
+}
+
+nav {
+    position: relative;
+    top: 10px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    color: rgb(0, 0, 194);
+    background-color: rgb(147, 244, 255);
+    margin-left: auto;
+    margin-right: auto;
+    text-align: left;
+    float: left;
+    padding: 15px;
+    line-height: 28px;
+    border-radius: 20px;
+}
+
+nav ul {
+    list-style-type: circle;
+}
+
+a {
+    text-decoration: none;
+}
+
+a:hover {
+    color: rgb(85, 85, 85);
+}
+
+a:visited {
+    color: none;
+}
+
+main {
+    position: relative;
+    margin-left: 15%;
+    margin-top: 15px;
+}
+
+body {
+    color: rgb(255, 255, 255);
+    background-color: #ff7f2a;
+}
+footer {
+    position: relative;
+    top: 15px;
+    background-color: #ffffff;
+    text-align: center;
+    margin-top: 0px;
+    font-size: 25px;
+    color: rgb(0, 0, 0);
+    height: 80px;
+    border-radius: 20px;
+}
+
+.titles {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding: 15px;
+    padding-left: 20px;
+    font-size: 30px;
+    text-align: center;
+}
+
+.text {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 20px;
+    padding: 10px;
+    padding-left: 20px;
+}
+
+#projects {
+    padding : 50px 10%;
+    text-align: center;
+    background-color : #f0f8ff;
+    color: #072d75;
+}
+
+#projects h1 {
+    font-size: 2.5em;
+    margin-bottom : 40px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 700;
+}
+
+.project-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.project-card{
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    width: 300px;
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.project-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+.project-card h2{
+    font-size: 1.5em;
+    margin-bottom: 10px;
+    color: #072d75;
+}
+
+.project-card p{
+    font-size: 1em;
+    color: #333;
+    line-height: 1.5;
+}

@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link href="../Style.css" rel="Stylesheet">
+    <title>Khalsa Aid</title>
+    <style>
+        main {
+            margin-right: 15%;
+        }
+        table {
+            border: 1px solid black;
+            border-collapse: collapse;
+            padding-top: 2px;
+            padding-bottom: 2px;
+            width: 20%;
+            position: relative;
+            margin-left: auto;
+            margin-right: auto;
+            border-left: none;
+        }
+
+        td {
+            text-align: right;
+            padding: 2px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <a href="../index.html" id="logo"><img src="../images/logo.PNG" height="150px" width="150px"><br>Khalsa Aid</a>
+    </header>
+    <nav id="nav">
+        <ul>
+            <li><a href="../ContactUs/contact.html"> Contact Us</a></li>
+            <li><a href="../Donate/donate.html"> Donate </a></li>
+            <li><a href="../News/news.html"> News </a></li>
+            <li><a href="../News/stories.html"> Stories </a></li>
+            <li><a href="../OurProjects/projects.html"> Project </a></li>
+            <li><a href="https://www.youtube.com/@KhalsaAid"> YT </a></li>
+            <hr>
+        </ul>
+    </nav>
+    <main>
+        <h3 class="titles">Donation Form</h3>
+        <form>
+            <table id="table">
+                <tr>
+                    <td>First Name</td>
+                    <td>
+                        <input type="text" name="firstname" id="firstname">
+                    </td>
+                    <td></td>
+                <tr>
+                    <td>Last Name:</td>
+                    <td>
+                        <input type="text" name="lastname" id="lastname">
+
+                    </td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td>Street Adress:</td>
+                    <td>
+                        <input type="text" name="streetadress" id="streetadress">
+                    </td>
+                </tr>
+                <tr>
+                    <td>Address</td>
+                    <td>City:</td>
+                    <td>
+                        <input type="text" name="city" id="city"><br>
+                    </td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td>Postal Code:</td>
+                    <td>
+                        <input type="text" name="postalcode" id="city">
+                    </td>
+                </tr>
+                <tr>
+                    <td>User Name:</td>
+                    <td>
+                        <input type="text" name="username" id="username">
+                    </td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>Password:</td>
+                    <td>
+                        <input type="password" name="password" id="password">
+                    </td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>Email Address:</td>
+                    <td>
+                        <input type="text" name="mail" id="mail">
+                    </td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>Phone Number:></td>
+                    <td>
+                        <input type="text" name="phone" id="phone">
+                    </td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td colspan="3" style="text-align: center; border-top: 1px solid black;">How
+                            would you like to be contact?</td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td style="text-align: left;">
+                        <input type="radio" name="contact" id="message">Text Message
+                    </td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td style="text-align: left;">
+                        <input type="radio" name="contact" id="mail">E-mail
+                    </td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td colspan="3" style="text-align: center; border-top: 1px solid black;">Which
+                            type of donation would you like to take part in?</td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td style="text-align: left;">
+                        <input type="checkbox" name="charityType" id="environmental">Environmental
+                    </td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td style="text-align: left;">
+                        <input type="checkbox" name="charityType" id="childCare">Child Care
+                    </td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td style="text-align: left;">
+                        <input type="checkbox" name="charityType" id="healthCare">Health Care
+                    </td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>Payment Method:</td>
+                    <td colspan="2" style="border-top: 1px solid black; text-align: center;"><select
+                            name="paymentmethod" id="paymentmethod">
+                            <option value="visa">VISA</option>
+                            <option value="debit">Debit</option>
+                            <option value="mastercard">MasterCard</option>
+                        </select></td>
+                </tr>
+                <tr>
+                    <td colspan="3" style="border-top: 1px solid black; text-align: center;">Special
+                            Request</td>
+                </tr>
+                <tr>
+                    <td colspan="3" style="text-align: center;">
+                        <textarea name="request" id="request" cols="60" rows="11"></textarea>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Rate Your Experience (with 10 is the best):</td>
+                    <td colspan="2" style="text-align: center; border-top: 1px solid black;">0<input type="range"
+                            name="experience" id="experience" min="0" max="10">10</td>
+                </tr>
+                <tr>
+                    <td colspan="3" style="text-align: center; border-top: 1px solid black;">
+                        <input type="submit">
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </main>
+    <footer id="footer">Contact at this
+        <a href="mailto:kaur-d13&#64webmail.uwinnipeg&#46;ca"> Email me</a><br>
+        <a href="#logo">Top of the page!</a>
+    </footer>
+</body>
+
+</html>
